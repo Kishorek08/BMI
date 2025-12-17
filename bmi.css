@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    background: #63aee4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2196f3;
+    color: rgb(143, 232, 102);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.result-normal { color: green; }
+.result-under { color: orange; }
+.result-over { color: red; }
+
+.chart {
+    text-align: left;
+}
+
+#history {
+    text-align: left;
+    font-size: 14px;
+}
+h1{
+    background-color: lightpink;
+    display: inline;
+}
+h3{
+    background-color: rgb(131, 238, 202);
+    display: inline;
+}
+li{
+    font-weight: bold;
+}
